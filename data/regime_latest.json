@@ -1,93 +1,93 @@
 {
-  "date": "2026-11-14",
-  "score": 6,
-  "regime": "BULLISH",
+  "date": "2026-11-21",
+  "score": 1,
+  "regime": "BEARISH",
   "spy": {
-    "price": 757.12,
-    "sma50": 764.8,
-    "sma200": 731.62,
-    "rsi": 53.5
+    "price": 715.87,
+    "sma50": 761.67,
+    "sma200": 732.69,
+    "rsi": 40.5
   },
   "vix": {
-    "spot": 19.3,
-    "vix3m": 20.62,
-    "ratio": 0.936,
-    "change_5d": -6.34
+    "spot": 35.89,
+    "vix3m": 30.94,
+    "ratio": 1.16,
+    "change_5d": 16.59
   },
   "breadth": {
-    "above_sma50": 72.7,
-    "above_sma200": 72.7
+    "above_sma50": 45.5,
+    "above_sma200": 45.5
   },
   "hyg": {
-    "price": 76.98,
-    "sma50": 77.17
+    "price": 76.53,
+    "sma50": 77.01
   },
   "components": {
     "spy_above_sma50": false,
     "sma50_above_sma200": true,
-    "breadth_sma50": true,
-    "breadth_sma200": true,
+    "breadth_sma50": false,
+    "breadth_sma200": false,
     "sectors_bullish": false,
-    "vix_contango": true,
+    "vix_contango": false,
     "hyg_above_sma50": false,
-    "vix_falling": true
+    "vix_falling": false
   },
   "sectors": {
     "XLB": {
       "name": "Materials",
-      "rsi": 55.8,
-      "status": "Bullish"
+      "rsi": 44.0,
+      "status": "Bearish"
     },
     "XLC": {
       "name": "Communication",
-      "rsi": 46.3,
-      "status": "Neutral"
+      "rsi": 40.6,
+      "status": "Bearish"
     },
     "XLE": {
       "name": "Energy",
-      "rsi": 54.8,
+      "rsi": 48.8,
       "status": "Neutral"
     },
     "XLF": {
       "name": "Financials",
-      "rsi": 63.4,
-      "status": "Bullish"
+      "rsi": 50.3,
+      "status": "Neutral"
     },
     "XLI": {
       "name": "Industrials",
-      "rsi": 47.2,
-      "status": "Neutral"
+      "rsi": 38.4,
+      "status": "Bearish"
     },
     "XLK": {
       "name": "Technology",
-      "rsi": 46.7,
-      "status": "Neutral"
+      "rsi": 38.8,
+      "status": "Bearish"
     },
     "XLP": {
       "name": "Consumer Staples",
-      "rsi": 67.8,
+      "rsi": 61.1,
       "status": "Bullish"
     },
     "XLRE": {
       "name": "Real Estate",
-      "rsi": 55.6,
-      "status": "Bullish"
+      "rsi": 47.4,
+      "status": "Neutral"
     },
     "XLU": {
       "name": "Utilities",
-      "rsi": 52.6,
+      "rsi": 48.8,
       "status": "Neutral"
     },
     "XLV": {
       "name": "Health Care",
-      "rsi": 73.2,
+      "rsi": 58.3,
       "status": "Bullish"
     },
     "XLY": {
       "name": "Consumer Disc",
-      "rsi": 59.6,
-      "status": "Bullish"
+      "rsi": 51.1,
+      "status": "Neutral"
     }
   },
-  "bullish_sectors": 6
+  "bullish_sectors": 2
 }
