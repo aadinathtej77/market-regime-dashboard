@@ -273,5 +273,16 @@
     "breadth50": 45.5,
     "breadth200": 45.5,
     "bullish_sectors": 2
+  },
+  {
+    "date": "2026-11-28",
+    "score": 4,
+    "regime": "NEUTRAL",
+    "spy_price": 728.32,
+    "vix_spot": 23.81,
+    "vix_ratio": 1.0,
+    "breadth50": 63.6,
+    "breadth200": 63.6,
+    "bullish_sectors": 4
   }
 ]
