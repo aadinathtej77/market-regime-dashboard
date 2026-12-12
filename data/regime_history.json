@@ -295,5 +295,16 @@
     "breadth50": 81.8,
     "breadth200": 72.7,
     "bullish_sectors": 3
+  },
+  {
+    "date": "2026-12-12",
+    "score": 3,
+    "regime": "BEARISH",
+    "spy_price": 705.29,
+    "vix_spot": 23.25,
+    "vix_ratio": 0.96,
+    "breadth50": 27.3,
+    "breadth200": 27.3,
+    "bullish_sectors": 2
   }
 ]
