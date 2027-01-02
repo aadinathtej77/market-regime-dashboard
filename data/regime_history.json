@@ -328,5 +328,16 @@
     "breadth50": 45.5,
     "breadth200": 63.6,
     "bullish_sectors": 4
+  },
+  {
+    "date": "2027-01-02",
+    "score": 3,
+    "regime": "BEARISH",
+    "spy_price": 723.41,
+    "vix_spot": 17.69,
+    "vix_ratio": 0.893,
+    "breadth50": 9.1,
+    "breadth200": 63.6,
+    "bullish_sectors": 1
   }
 ]
